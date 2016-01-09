@@ -18,13 +18,13 @@ Pre-compiled binaries of llvm for most embedded targets are already available on
 
 Please choose the correct binaries for your platform and download them onto you board into any folder using the wget command as shown below:
 
-wget <paste internet link to binary here> (eg:- wget http://llvm.org/releases/3.5.0/clang+llvm-3.5.0-armv7a-linux-gnueabihf.tar.xz) 
+$ wget <paste internet link to binary here> (eg:- wget http://llvm.org/releases/3.5.0/clang+llvm-3.5.0-armv7a-linux-gnueabihf.tar.xz) 
 
 if your board isn't connected to the internet, download the binaries manually and transfer to your board through scp/sftp etc.
 
 to extract the binaries use the command:
 
-tar -zxvf \<name of downloaded/transferred binary\> (eg:- tar xvf clang+llvm-3.5.0-armv7a-linux-gnueabihf.tar.xz)
+$ tar -zxvf <name of downloaded/transferred binary> (eg:- tar xvf clang+llvm-3.5.0-armv7a-linux-gnueabihf.tar.xz)
 
 once this is done you will get a folder in your zedboard with the following structure as shown below.
 
