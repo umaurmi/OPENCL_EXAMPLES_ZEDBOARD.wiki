@@ -24,7 +24,7 @@ if your board isn't connected to the internet, download the binaries manually an
 
 to extract the binaries use the command:
 
-    $tar -zxvf <name of downloaded/transferred binary> (eg:- tar xvf clang+llvm-3.5.0-armv7a-linux-gnueabihf.tar.xz)
+        $tar -zxvf <name of downloaded/transferred binary> (eg:- tar xvf clang+llvm-3.5.0-armv7a-linux-gnueabihf.tar.xz)
 
 once this is done you will get a folder in your zedboard with the following structure as shown below.
 
