@@ -52,3 +52,9 @@ Once all the steps above are done, you can check whether llvm works properly on 
 
     $llvm-config --version
 
+
+#Installing LLVM from source.
+
+In case your device's pre-built binary isint available on the llvm website then you would have to compile it from source, please use the wiki given below to do the same: 
+
+https://github.com/pacs-course/pacs/wiki/Instructions-to-install-clang-3.1-on-ubuntu-12.04.1-and-12.10 
