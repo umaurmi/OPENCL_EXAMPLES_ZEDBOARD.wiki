@@ -58,3 +58,27 @@ Once all the steps above are done, you can check whether llvm works properly on 
 In case your device's pre-built binary isint available on the llvm website then you would have to compile it from source, please use the wiki given below to do the same: 
 
 https://github.com/pacs-course/pacs/wiki/Instructions-to-install-clang-3.1-on-ubuntu-12.04.1-and-12.10 
+
+
+#Hardware locality (libhwloc-dev)
+Hardware locality is a tool that is required by pocl, if you are trying to install it in a non-arm based target you can directly install it using apt-get libhwloc-dev
+
+
+for arm based targets, you need to compile it from source, steps are given below.
+
+ * Download the latest stable version of hwloc from <a href="http://www.open-mpi.org/projects/hwloc/" target="_blank">http://www.open-mpi.org/projects/hwloc/</a>
+ * Downlosd the hwloc binaries using:
+    $wget <internet link to download> (eg:- wget http://www.open-mpi.org/software/hwloc/v1.11/downloads/hwloc-1.11.2.tar.gz)
+   The current stable version is hwloc-1.11.2 as shown in the example. If your target cannot access the internet, download the binaries separately and transfer them to your board using SCP/SFTP
+ * extract the binaries using:
+    $tar -zxvf <comprressed name of binary>  (eg:- tar -zxvf hwloc-1.11.2.tar.gz)
+ * enter the extracted folder and run the following commands:
+    >./configure
+    >make
+    >sudo make install
+
+
+
+
+
+
