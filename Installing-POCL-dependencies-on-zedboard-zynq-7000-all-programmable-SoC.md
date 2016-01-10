@@ -27,3 +27,13 @@ to extract the binaries use the command:
     $tar -zxvf <name of downloaded/transferred binary> (eg:- tar xvf clang+llvm-3.5.0-armv7a-linux-gnueabihf.tar.xz)
 
 once this is done you will get a folder in your zedboard with the following structure as shown below.
+
+    >bin/
+    >docs/
+    >include/
+    >lib/
+    >share/
+
+These folders contain the pre-compiled binaries of llvm. (The example shown is for arm.
+
+Now these binaries can either be copied to the respective bin, include folders in your linux file system or you could add these folders to the PATH environment variable.
