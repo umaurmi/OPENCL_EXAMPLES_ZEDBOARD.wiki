@@ -66,18 +66,19 @@ Hardware locality is a tool that is required by pocl, if you are trying to insta
 
 for arm based targets, you need to compile it from source, steps are given below.
 
- * Download the latest stable version of hwloc from <a href="http://www.open-mpi.org/projects/hwloc/" target="_blank">http://www.open-mpi.org/projects/hwloc/</a>
- * Downlosd the hwloc binaries using:
+Download the latest stable version of hwloc from <a href="http://www.open-mpi.org/projects/hwloc/" target="_blank">http://www.open-mpi.org/projects/hwloc/</a>
+
+Download the hwloc binaries using:
 
     $wget <internet link to download> (eg:- wget http://www.open-mpi.org/software/hwloc/v1.11/downloads/hwloc-1.11.2.tar.gz)
 
+The current stable version is hwloc-1.11.2 as shown in the example. If your target cannot access the internet, download the binaries separately and transfer them to your board using SCP/SFTP
 
-   The current stable version is hwloc-1.11.2 as shown in the example. If your target cannot access the internet, download the binaries separately and transfer them to your board using SCP/SFTP
- * extract the binaries using:
+extract the binaries using:
 
     $tar -zxvf <comprressed name of binary>  (eg:- tar -zxvf hwloc-1.11.2.tar.gz)
 
- * enter the extracted folder and run the following commands:
+enter the extracted folder and run the following commands:
 
     >./configure
     >make
