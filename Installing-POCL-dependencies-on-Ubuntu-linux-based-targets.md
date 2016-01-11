@@ -122,6 +122,13 @@ After extraction enter the ocl-icd directory, run the following commands to inst
     > sudo make install
 
 
+#Misc. Linux packages available through apt-get
+
+Apart from the above listed dependencies also install the below listed miscellaneous dependencies required by pocl
+
+
+    $sudo apt-get install g++ cmake build-essential libffi-dev libltdl-dev libtool
+
 
 
 
