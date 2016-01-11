@@ -100,6 +100,8 @@ The headers need to be downloaded manually from the internet and placed in a fol
 #OpenCL ICD Loader(ocl-icd)
 In order for opencl c to function properly we need an opencl ICD loader. Khronos provides their own icd loader available on github, but in order to use the khronos version it must be patched as told in the POCL documentation for <a href="http://portablecl.org/docs/html/development.html#khronos-icd-loader" target="_blank">khronos-icd-loader</a>. 
 
+Our implementation has been successfully tested with the free ocl-icd version which was also sourced from the pocl documentation:- <a href="http://portablecl.org/docs/html/development.html#ocl-icd" target="_blank">http://portablecl.org/docs/html/development.html#ocl-icd</a>. 
+
 
 
 
