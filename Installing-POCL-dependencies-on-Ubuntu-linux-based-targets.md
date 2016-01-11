@@ -98,9 +98,25 @@ The version of POCL used by us supports version 1.2 of the OpenCL headers.
 The headers need to be downloaded manually from the internet and placed in a folder named "CL" inside /usr/include. Please create this folder if necessary and paste all the header files(.h,.hpp) inside it for opencl code to be able to use.
 
 #OpenCL ICD Loader(ocl-icd)
-In order for opencl c to function properly we need an opencl ICD loader. Khronos provides their own icd loader available on github, but in order to use the khronos version it must be patched as told in the POCL documentation for <a href="http://portablecl.org/docs/html/development.html#khronos-icd-loader" target="_blank">khronos-icd-loader</a>. 
+In order for opencl-c to function properly we need an opencl ICD loader. Khronos provides their own icd loader available on github, but in order to use the khronos version it must be patched as told in the POCL documentation for <a href="http://portablecl.org/docs/html/development.html#khronos-icd-loader" target="_blank">khronos-icd-loader</a>. 
 
 Our implementation has been successfully tested with the free ocl-icd version which was also sourced from the pocl documentation:- <a href="http://portablecl.org/docs/html/development.html#ocl-icd" target="_blank">http://portablecl.org/docs/html/development.html#ocl-icd</a>. 
+
+From the downloads page of ocl-icd first download the ocl-icd packahe onto your target as shown below:
+
+    $wget <internet link of download> (eg:- wget https://forge.imag.fr/frs/download.php/213/ocl-icd-1.2.1.tar.gz)
+
+P.S. we were able to successfully get it working with only version 1.2.1, so please be careful to check compatibility of the version of pocl, version of icd and version of opencl headers for your implementation.
+
+Once the file is downloaded extract the contents with the tar command:
+
+    $tar -zxvf <path to tarball> (eg:- tar -zxvf ocl-icd-1.2.1.tar.gz)
+
+After extraction enter the ocl-icd directory, run the following commands to install.
+
+    > ./configure
+    > make
+    > sudo make install
 
 
 
