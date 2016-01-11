@@ -14,6 +14,9 @@ Details of getting all the above dependencies are given in this wiki.
 
 #Installing LLVM using pre-built binaries(clang/compiler-rt included)
 
+Before installing LLVM for POCL please identify the LLVM version that is compatible with the version of POCL intended for your application. 
+From our trials we have noticed that higher versions of POCL are compatible with lower versions of llvm but not vice versa, hence always ensure that the POCL version you choose is >= LLVM version
+
 Pre-compiled binaries of llvm for most embedded targets are already available on the llvm downloads website:- http://llvm.org/releases/download.html
 
 Please choose the correct binaries for your platform and download them onto you board into any folder using the wget command as shown below:
