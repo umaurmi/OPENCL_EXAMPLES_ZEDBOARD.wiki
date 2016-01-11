@@ -85,6 +85,21 @@ enter the extracted folder and run the following commands:
     >sudo make install
 
 
+#OpenGL Headers
+The OpenCL as well as OpenCL headers are required by the ocl-icd package which in turn is required by the the POCL package. In order to install the OpenGL headers just install the following packages using apt-get:
+
+    $sudo apt-get install  freeglut3 freeglut3-dev
+
+#OpenCL Headers
+In order to include the OpenCL header files while writing code, the opencl headers need to be found in /usr/include/CL in order to do this we must download the opencl headers from the <a href="https://www.khronos.org/registry/cl/" target="_blank">Khronos OpenCL Registry</a>
+
+The version of POCL used by us supports version 1.2 of the OpenCL headers.
+
+The headers need to be downloaded manually from the internet and placed in a folder named "CL" inside /usr/include. Please create this folder if necessary and paste all the header files(.h,.hpp) inside it for opencl code to be able to use.
+
+#OpenCL ICD Loader(ocl-icd)
+In order for opencl c to function properly we need an opencl ICD loader. Khronos provides their own icd loader available on github, but in order to use the khronos version it must be patched as told in the POCL documentation for <a href="http://portablecl.org/docs/html/development.html#khronos-icd-loader" target="_blank">khronos-icd-loader</a>. 
+
 
 
 
