@@ -21,3 +21,27 @@ in parallel programming on heterogeneous platforms.</p>
 
 In order to install POCL first identify the <a href="http://pocl.sourceforge.net/download.html">version of POCL</a> that is suited for your application and install the corresponding version of LLVM as mentioned in the <a href="https://github.com/umaurmi/OPENCL_EXAMPLES_ZEDBOARD/wiki/Installing-POCL-dependencies-on-Ubuntu-linux-based-targets">dependencies wiki</a> 
 From our trials we have noticed that higher versions of POCL are compatible with lower versions of llvm but not vice versa, hence always ensure that the POCL version you choose is >= LLVM version
+
+P.S.:- For the implementation on the zedboard we have tried with POCL-0.11 and LLVM-3.5.0
+
+
+To install POCL, first download the version of POCL from the <a href="http://pocl.sourceforge.net/download.html">Downloads page</a>. This can be done either using wget as shown below or you can manually download them from the internet and transfer to your target board using scp/sftp.
+
+    $wget <download link of pocl version> (eg:- wget http://pocl.sourceforge.net/downloads/pocl-0.11.tar.gz)
+
+Once you have downloaded the tarball, untar it using the tar command as below.
+
+    $tar -zxvf <path to tarball> (eg:- tar -zxvf pocl-0.11.tar.gz)
+
+After extraction use the following commands to install:
+
+
+    > ./configure --prefix=/usr/local/pocl
+    > make
+    > sudo make install
+
+
+If the configuration or installation fails for any reason, please make sure that all the dependencies have been installed properly and try again. 
+
+For any other issues, please raise a github issue.
+
