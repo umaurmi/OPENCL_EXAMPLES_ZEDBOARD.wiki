@@ -19,4 +19,5 @@ in parallel programming on heterogeneous platforms.</p>
 
 #Installing POCL
 
-In order to install POCL first identify the version of POCL that is suited for your application and install the corresponding version of LLVM as mentioned in the <a href="https://github.com/umaurmi/OPENCL_EXAMPLES_ZEDBOARD/wiki/Installing-POCL-dependencies-on-Ubuntu-linux-based-targets">dependencies wiki</a>
+In order to install POCL first identify the <a href="http://pocl.sourceforge.net/download.html">version of POCL</a> that is suited for your application and install the corresponding version of LLVM as mentioned in the <a href="https://github.com/umaurmi/OPENCL_EXAMPLES_ZEDBOARD/wiki/Installing-POCL-dependencies-on-Ubuntu-linux-based-targets">dependencies wiki</a> 
+From our trials we have noticed that higher versions of POCL are compatible with lower versions of llvm but not vice versa, hence always ensure that the POCL version you choose is >= LLVM version
