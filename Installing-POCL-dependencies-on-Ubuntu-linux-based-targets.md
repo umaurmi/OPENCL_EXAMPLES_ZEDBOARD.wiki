@@ -58,16 +58,16 @@ Once all the steps above are done, you can check whether llvm works properly on 
 
 #Installing LLVM from source.
 
-In case your device's pre-built binary isint available on the llvm website then you would have to compile it from source, please use the wiki given below to do the same: 
+In case your device's pre-built binary isn't available on the llvm website then you would have to compile it from source, please use the wiki given below to do the same: 
 
 https://github.com/pacs-course/pacs/wiki/Instructions-to-install-clang-3.1-on-ubuntu-12.04.1-and-12.10 
 
 
 #Hardware locality (libhwloc-dev)
-Hardware locality is a tool that is required by pocl, if you are trying to install it in a non-arm based target you can directly install it using apt-get libhwloc-dev
+Hardware locality is a tool that is required by pocl. If you are trying to install it in a non-arm based target you can directly install it using apt-get libhwloc-dev.
 
 
-for arm based targets, you need to compile it from source, steps are given below.
+For arm based targets, you need to compile it from source, steps are given below.
 
 Download the latest stable version of hwloc from <a href="http://www.open-mpi.org/projects/hwloc/" target="_blank">http://www.open-mpi.org/projects/hwloc/</a>
 
@@ -89,7 +89,7 @@ enter the extracted folder and run the following commands:
 
 
 #OpenGL Headers
-The OpenCL as well as OpenCL headers are required by the ocl-icd package which in turn is required by the the POCL package. In order to install the OpenGL headers just install the following packages using apt-get:
+The OpenCL as well as OpenGL headers are required by the ocl-icd package which in turn is required by the the POCL package. In order to install the OpenGL headers just install the following packages using apt-get:
 
     $sudo apt-get install  freeglut3 freeglut3-dev
 
