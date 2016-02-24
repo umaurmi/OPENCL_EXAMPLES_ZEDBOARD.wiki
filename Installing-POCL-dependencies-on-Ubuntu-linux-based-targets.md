@@ -91,7 +91,7 @@ enter the extracted folder and run the following commands:
 #OpenGL Headers
 The OpenCL as well as OpenGL headers are required by the ocl-icd package which in turn is required by the the POCL package. In order to install the OpenGL headers just install the following packages using apt-get:
 
-    $sudo apt-get install  freeglut3 freeglut3-dev
+    $sudo apt-get install  freeglut3 freeglut3-dev libgles2-mesa-dev
 
 #OpenCL Headers
 In order to include the OpenCL header files while writing code, the opencl headers need to be found in /usr/include/CL in order to do this we must download the opencl headers from the <a href="https://www.khronos.org/registry/cl/" target="_blank">Khronos OpenCL Registry</a>
@@ -127,7 +127,7 @@ After extraction enter the ocl-icd directory, run the following commands to inst
 Apart from the above listed dependencies also install the below listed miscellaneous dependencies required by pocl
 
 
-    $sudo apt-get install g++ cmake build-essential libffi-dev libltdl-dev libtool
+    $sudo apt-get install g++ cmake build-essential libffi-dev libltdl-dev libtool libz-dev
 
 
 
